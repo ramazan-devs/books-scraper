@@ -17,7 +17,6 @@ while url:
         cost = book.find('p', class_='price_color').text
         data.append((name, cost))
     next_btn = soup.find('li', class_='next')
-    print(url, response.status_code)
     if next_btn:
         href = next_btn.find('a')['href']
         url = urljoin(url, href)
